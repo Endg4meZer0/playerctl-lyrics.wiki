@@ -1,4 +1,4 @@
-**Waybar**
+### Waybar
 ```
 "custom/playerctl-lyrics": {
 	"exec": "/path/to/playerctl-lyrics",
