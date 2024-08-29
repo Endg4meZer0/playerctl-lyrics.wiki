@@ -19,6 +19,8 @@ If no `config.json` is found in the said folder, the default configuration is us
         "cacheLifeSpan": 0
     },
     "output": {
+        "timestampOffset": 0,
+        "terminalOutputInOneLine": false,
         "showSongNotFoundWarning": true,
         "showNotSyncedLyricsWarning": true,
         "showGettingLyricsMessage": true,
@@ -42,8 +44,10 @@ If no `config.json` is found in the said folder, the default configuration is us
 </details>
 
 ## Notes on some of the options
+* Available configuration options for `playerctl` can be set accordingly to `man playerctl`.
 * `playerctlMetadataCheckInterval` - is measured in seconds and can be float.
 * `cacheDir` - if `$XDG_CACHE_DIR` is not set, automatically falls back to `$HOME/.cache`.
-* `cacheLifeSpan` - is measured in days and can only be integer. 0 means cache is saved permanently.
+* `cacheLifeSpan` - is measured in days and can only be non-negative integer. 0 means cache is saved permanently.
+* `timestampOffset` - is measured in milliseconds. Positive values make lyrics appear later, negative - earlier.
 * `romanization/japanese` - can NOT romanize kanji.
 * `instrumental/interval` - is measured in seconds and can be float.
