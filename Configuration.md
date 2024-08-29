@@ -49,5 +49,6 @@ If no `config.json` is found in the said folder, the default configuration is us
 * `cacheDir` - if `$XDG_CACHE_DIR` is not set, automatically falls back to `$HOME/.cache`.
 * `cacheLifeSpan` - is measured in days and can only be non-negative integer. 0 means cache is saved permanently.
 * `timestampOffset` - is measured in milliseconds. Positive values make lyrics appear later, negative - earlier.
+* `terminalOutputInOneLine` - do NOT use this option if you're using the app to redirect output to another app like waybar or other bars or etc. It is intended only for terminal usage.
 * `romanization/japanese` - can NOT romanize kanji.
 * `instrumental/interval` - is measured in seconds and can be float.
